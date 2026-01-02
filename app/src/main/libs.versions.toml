@@ -1,0 +1,7 @@
+toml
+[versions]
+# ... vos versions existantesksp = "2.0.21-1.0.25"
+
+[plugins]
+# ... vos plugins existants
+google-devtools-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
